@@ -4,3 +4,6 @@ For installation issues, and for a small howto for creating new tests, please re
 
 A test stream for the testsuite can be downloaded from 
 [[http://www.mit-xperts.com/download/irtws201011.zip]]
+
+The testsuite is licensed by Creative Commons Attribution Share Alike license
+terms, see [[http://creativecommons.org/licenses/by-sa/3.0/]]
