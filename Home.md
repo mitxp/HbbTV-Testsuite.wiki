@@ -7,3 +7,5 @@ A test stream for the testsuite can be downloaded from
 
 The testsuite is licensed by Creative Commons Attribution Share Alike license
 terms, see [[http://creativecommons.org/licenses/by-sa/3.0/]]
+
+You can run the test suite on [[http://itv.mit-xperts.com/hbbtvtest/index.php]]
