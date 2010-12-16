@@ -1,0 +1,24 @@
+# Change Log
+This page lists all changes on the test suite.
+
+# v1.3.0 (2010-12-16)
+* Video controls: bugfix when seeking: offset is in milliseconds (thanks to Toshiba)
+* Application manager: use createChannelObject in broadcast-independent app, instead of channel list which is not available (thanks to Sony)
+* added tests for OIPF configuration and OIPF parental control (thanks to Sony for providing test material)
+* Fixed JS bug in about/index.php
+
+# v1.2.0 (2010-12-13)
+* User agent: fixed verification of video player (thanks to Toshiba) and verification of user agent string (thanks to VideoWeb)
+* Client SSL certificate: updated certificate, as old certificate expired
+* Added added missing fast_forward / rewind keys to keycodes.js (thanks to Sony)
+* added AVComponents test (thanks to Sony for providing test material)
+* updated about page to include contributors and app source
+
+# v1.1.1 (2010-12-09)
+* Application manager: fixed access to getFreeMem (thanks to hyperpanel 
+* Streaming video playback events: wait till video starts playing before actually pausing it (thanks to Sony)
+* Streaming video/audio formats: fixed audio mp4 content type (thanks to Sony)
+* dvb URLs: fixed component tag (thanks to Toshiba)
+
+# v1.0.0 (2010-11-23)
+* initial release
