@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.3.1 (2010-12-17)
+* Get and set channel: added missing tests for currentChannel via privateData / nextChannel / prevChannel / setVolume
+* OIPF Capabilities: added missing tests for number of SD/HD video decoders
+* StreamEvent: added missing test for listening via dvb URL
+
 # v1.3.0 (2010-12-16)
 * Video controls: bugfix when seeking: offset is in milliseconds (thanks to Toshiba)
 * Application manager: use createChannelObject in broadcast-independent app, instead of channel list which is not available (thanks to Sony)
