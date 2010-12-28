@@ -3,6 +3,7 @@ This page lists all changes on the test suite.
 
 # v1.3.2 (2010-12-28)
 * Streaming video playback events: added more invalid video tests to check the different values of the video/broadcast error variable (thanks to PPAT)
+* Video swapping and scaling: added display for expected video position, added video clipping test
 
 # v1.3.1 (2010-12-17)
 * Get and set channel: added missing tests for currentChannel via privateData / nextChannel / prevChannel / setVolume
