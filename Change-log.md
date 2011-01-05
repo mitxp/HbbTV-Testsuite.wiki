@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.3.3 (2011-01-05)
+* fixed extraSD/HDVideoDecodes detection in OIPF capabilities
+
 # v1.3.2 (2010-12-28)
 * Streaming video playback events: added more invalid video tests to check the different values of the video/broadcast error variable (thanks to PPAT)
 * Video swapping and scaling: added display for expected video position, added video clipping test
