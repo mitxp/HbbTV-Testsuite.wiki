@@ -15,3 +15,6 @@ include the MIT-xperts logo (you may add additional logos, though).
 
 ## Changes
 Changes to the the test suite can be found in the [[Change Log]].
+
+## TODOs
+A list of things that still need to be done (including a list of things we don't intend to test), can be found in the [[TODOs]].
