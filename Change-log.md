@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.3.4 (2011-01-19)
+* Font rendering: used correct letter gothic 12 pitch font in reference image
+* Streaming Video Playback Events: removed onPlaySpeedChanged event test
+
 # v1.3.3 (2011-01-05)
 * fixed extraSD/HDVideoDecodes detection in OIPF capabilities
 
