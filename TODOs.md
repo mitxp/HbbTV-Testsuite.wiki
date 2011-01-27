@@ -1,9 +1,7 @@
 ## Things still missing in the test suite (high priority)
 * Subtitle tests: in broadcast as well as in streaming video
-* Live video with chunked transfer coding
 * video/broadcast object Z index handling
 * onChannelChangeError
-* onPayPositionChanged
 * streaming video: return value of play() - if it returns true, at least one play state change event shall be generated
 * Reuse streaming video object: e.g. create video/mp4, change type to video/mpeg and play transport stream
 * application/oipfDrmAgent (OIPF 7.6 + HbbTV 8.2.3)
