@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.3.5 (2011-01-27)
+* Video swapping and scaling: fixed broken CSS left positioning for video, clarified text describing video position
+* Streaming video playback events: do not display data from previous test step
+* Streaming audio/video formats: removed some old test videos, added new video for live video streaming test
+* Fixed boundarytesturls setting in settings.js
+
 # v1.3.4 (2011-01-19)
 * Font rendering: used correct letter gothic 12 pitch font in reference image
 * Streaming Video Playback Events: removed onPlaySpeedChanged event test
