@@ -1,5 +1,20 @@
 # Change Log
 This page lists all changes on the test suite.
+# v1.4.1 (2011-03-14)
+* User agent: fixed test on itv.ard.de installation (always reported URL was not requested)
+* Key codes / key events + Keyset mask: changed test to support VK_PLAY_PAUSE instead of VK_PLAY and VK_PAUSE 
+
+# v1.4.0 (2011-02-24, post IRT workshop version)
+* Memory audio: renamed squeeze.mp4 to squeeze.aac (as 7.14.10.1 says that file extension shall be .aac)
+* Video controls: allow seeking in video to take longer than than 10 secs
+* Video controls: allow small inaccuracy when seeking in video 
+* Application manager: removed application boundary tests, as specification changed
+* Application manager: renamed XML AIT to have .aitx file extension
+* Application manager: createApplication now also passes an anchor (hash) to test this feature
+* StreamEvent: added missing initVideo() call to initialize video object (which is required to receive StreamEvents)
+* AVComponents: changed to support testing multiple audios and subtitles (this requires a new test stream file)
+* User agent: extended uagent tests, display uagent for video player
+* removed volume tests as volume control was removed from HbbTV
 
 # v1.3.5 (2011-01-27)
 * Video swapping and scaling: fixed broken CSS left positioning for video, clarified text describing video position
