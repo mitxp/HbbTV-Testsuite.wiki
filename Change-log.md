@@ -2,6 +2,7 @@
 This page lists all changes on the test suite.
 
 # v1.4.1 (2011-03-14)
+* fixed service ID of 2nd service in settings.js file
 * Application manager: added second test for createApplication with hash url only
 * User agent: fixed test on itv.ard.de installation (always reported URL was not requested)
 * Key codes / key events + Keyset mask: changed test to support VK_PLAY_PAUSE instead of VK_PLAY and VK_PAUSE 
