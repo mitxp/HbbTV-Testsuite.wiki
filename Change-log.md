@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.4.2 (2011-03-25)
+* Font rendering: fixed Letter Gothic font name
+* AVComponents: removed some audio checks, as SI data does not contain this information
+* Channel List: added more validity checks
+* Application manager: fixed error message when createChannelObject fails in xmlaitapp
+
 # v1.4.1 (2011-03-14)
 * fixed service ID of 2nd service in settings.js file
 * Application manager: added second test for createApplication with hash url only
