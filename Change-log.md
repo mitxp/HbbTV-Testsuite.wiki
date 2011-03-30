@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.4.3 (2011-03-30)
+* Changed font rendering width reference image. New image is now hopefully correct.
+* Move release information to own releaseinfo.js file (internal restructuring)
+
 # v1.4.2 (2011-03-25)
 * Font rendering: fixed Letter Gothic font name
 * AVComponents: removed some audio checks, as SI data does not contain this information
