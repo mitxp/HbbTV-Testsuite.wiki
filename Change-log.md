@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.4.4 (2011-05-03)
+* Changed font rendering (now two sub pages): (1) old page as before testing rendering width and height, (2) new page testing font styles (bold, underline, italic)
+
 # v1.4.3 (2011-03-30)
 * Changed font rendering width reference image. New image is now hopefully correct.
 * Move release information to own releaseinfo.js file (internal restructuring)
