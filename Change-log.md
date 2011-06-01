@@ -1,7 +1,7 @@
 # Change Log
 This page lists all changes on the test suite.
 
-# v1.4.5 (2011-06-01)
+# v1.4.5 (2011-06-01, post IRT workshop version)
 * Streaming video/audio formats: added nacamar live stream urls.
 * Application manager / XML AIT app: added missing app.destroyApplication call after app.createApplication.
 * Memory audio: fixed Content-Type of squeeeze sound.
