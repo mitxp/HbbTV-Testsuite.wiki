@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.4.5 (2011-06-01)
+* Streaming video/audio formats: added nacamar live stream urls.
+* Application manager / XML AIT app: added missing app.destroyApplication call after app.createApplication.
+* Memory audio: fixed Content-Type of squeeeze sound.
+
 # v1.4.4 (2011-05-03)
 * Changed font rendering (now two sub pages): (1) old page as before testing rendering width and height, (2) new page testing font styles (bold, underline, italic)
 
