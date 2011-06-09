@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.4.6 (2011-06-09)
+* Parental control: fixed bug when displaying error message
+* Get and set channel: currentChannel test: Also validate channel name.
+
 # v1.4.5 (2011-06-01, post IRT workshop version)
 * Streaming video/audio formats: added nacamar live stream urls.
 * Application manager / XML AIT app: added missing app.destroyApplication call after app.createApplication.
