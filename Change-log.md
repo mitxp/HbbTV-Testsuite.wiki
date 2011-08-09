@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.5.0 (2011-08-09, IRT workshop version)
+* changed channel IDs for new local playout
+* some minor cosmetic changes
+
 # v1.4.6 (2011-06-09)
 * Parental control: fixed bug when displaying error message
 * Get and set channel: currentChannel test: Also validate channel name.
