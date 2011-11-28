@@ -1,6 +1,13 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.5.2 (2011-11-28, IRT workshop version)
+* AVComponents: reduced background div size in order to be able to show the subtitles
+* Video formats: fixed link to ZDF sample video
+* OIPF Capabilities: workaround in case XMLSerializer is not supported
+* Date and time check: also allow time from test stream next to current time
+* StreamEvent: test whether data was received
+
 # v1.5.0 (2011-08-09, IRT workshop version)
 * changed channel IDs for new local playout
 * some minor cosmetic changes
