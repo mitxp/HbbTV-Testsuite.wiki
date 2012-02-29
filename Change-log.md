@@ -5,6 +5,7 @@ This page lists all changes on the test suite.
 * enhanced cookie check again
 * changed live streaming URLs
 * provide more details when checking current service
+* adapted memory audio playback to OIPF errata
 
 # v1.5.3 (2012-02-21)
 * enhanced cookie check
