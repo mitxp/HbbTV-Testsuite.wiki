@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.5.4 (2012-02-29, IRT workshop version)
+* enhanced cookie check again
+* changed live streaming URLs
+* provide more details when checking current service
+
 # v1.5.3 (2012-02-21)
 * enhanced cookie check
 
