@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.5.5 (2012-05-09, IRT workshop version)
+* clientssl: added certs for more devices
+* videocomponents: video test aspect ratio fix
+* videoformats: added more live streaming formats
+
 # v1.5.4 (2012-02-29, IRT workshop version)
 * enhanced cookie check again
 * changed live streaming URLs
