@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.5.6 (2012-08-13, IRT workshop version)
+* videoformats: changed list of video formats (removed olympia streams which don't exist anymore)
+* videocontrols: improved test for play speed (wait for playState before checking play speed)
+
 # v1.5.5 (2012-05-09, IRT workshop version)
 * clientssl: added certs for more devices
 * videocomponents: video test aspect ratio fix
