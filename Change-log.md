@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.6.0 (2012-11-21, IRT workshop version)
+* added EIT tests for HbbTV 1.2.1
+* fixed Date/Time test to correspond with stream time
+
 # v1.5.7 (2012-09-23)
 * clientssl: updated certificates as old certs did expire
 
