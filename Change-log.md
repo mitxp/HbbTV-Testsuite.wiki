@@ -1,6 +1,14 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.6.1 (2013-02-28, IRT workshop version)
+* allowed HbbTV 1.2.1 / +DRM in user agent
+* EIT test: do not display all scheduled events so at least first/last event fits on screen
+* audio/video formats: fixed mp4 audio url
+* client SSL: added missing CN
+* adapted Date/Time to correspond with new stream released together with this version
+* released new test stream
+
 # v1.6.0 (2012-11-21, IRT workshop version)
 * added EIT tests for HbbTV 1.2.1
 * fixed Date/Time test to correspond with stream time
