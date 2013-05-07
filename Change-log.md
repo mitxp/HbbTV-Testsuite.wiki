@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.0 (2013-05-07)
+* Added tests for MPEG-DASH / AVControls for broadband video / E-AC3 / DRM (thanks to DOLBY for providing the videos)
+* video formats: Added test for HTTPS video (thanks to Samsung for pointing out this missing test)
+* parental control: validate the actual parental control threshold (should be age 6 with the new test transport stream which will be released after next IRT IOP Workshop)
+* EIT events: validate EIT present event text
+
 # v1.6.1 (2013-02-28, IRT workshop version)
 * allowed HbbTV 1.2.1 / +DRM in user agent
 * EIT test: do not display all scheduled events so at least first/last event fits on screen
