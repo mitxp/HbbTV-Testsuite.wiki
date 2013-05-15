@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.1 (2013-05-15, IRT workshop version)
+* Fixes for parental control test: show retrieved value
+* Fixes for EIT tests: correct compare of event text
+* Fixes for Dolby tests: removed overscan div, creating scroll bars on some devices
+
 # v1.7.0 (2013-05-07)
 * Added tests for MPEG-DASH / AVControls for broadband video / E-AC3 / DRM (thanks to DOLBY for providing the videos)
 * video formats: Added test for HTTPS video (thanks to Samsung for pointing out this missing test)
