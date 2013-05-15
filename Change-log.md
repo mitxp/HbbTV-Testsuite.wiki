@@ -5,6 +5,7 @@ This page lists all changes on the test suite.
 * Fixes for parental control test: show retrieved value
 * Fixes for EIT tests: correct compare of event text
 * Fixes for Dolby tests: removed overscan div, creating scroll bars on some devices
+* Released new test stream.
 
 # v1.7.0 (2013-05-07)
 * Added tests for MPEG-DASH / AVControls for broadband video / E-AC3 / DRM (thanks to DOLBY for providing the videos)
