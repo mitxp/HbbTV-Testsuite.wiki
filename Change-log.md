@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.2 (2013-08-07, IRT workshop version)
+* AVComponents: test component selection after 2sec to allow asynchronous selection
+* Released new test stream.
+
 # v1.7.1 (2013-05-15, IRT workshop version)
 * Fixes for parental control test: show retrieved value
 * Fixes for EIT tests: correct compare of event text
