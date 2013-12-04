@@ -1,6 +1,14 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.3 (2013-12-04, IRT workshop version)
+* EIT p/f test: signalled EIT event is now in the past to actually test for EIT present event and not EIT schedule
+* Video formats: Removed old broken live stream URLs.
+* ClientSSL: Added new CNs.
+* Parental Rating: Accept any threshold, as this threshold is user-configurable.
+* Fixed some spelling mistakes.
+* Released new test stream.
+
 # v1.7.2 (2013-08-07, IRT workshop version)
 * AVComponents: test component selection after 2sec to allow asynchronous selection
 * Released new test stream.
