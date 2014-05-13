@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.4 (2014-05-13, IRT workshop version)
+* AVComponents test: adapted to support HbbTV 1.2
+
 # v1.7.3 (2013-12-04, IRT workshop version)
 * EIT p/f test: signalled EIT event is now in the past to actually test for EIT present event and not EIT schedule
 * Video formats: Removed old broken live stream URLs.
