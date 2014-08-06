@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.5 (2014-08-06, IRT workshop version)
+* Dolby tests: same adaptations to support HbbTV 1.2 as in AVComponents test
+
 # v1.7.4 (2014-05-13, IRT workshop version)
 * AVComponents test: adapted to support HbbTV 1.2
 
