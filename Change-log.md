@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.6 (2014-10-02)
+* Added some additional LocalSystem tests (provided by sunglim) to OIPF Configuration test group
+
 # v1.7.5 (2014-08-06, IRT workshop version)
 * Dolby tests: same adaptations to support HbbTV 1.2 as in AVComponents test
 
