@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.7.7 (2014-12-09, IRT workshop version)
+* Fixed cache parameter in memory audio test
+* Updated stream / stream time
+
 # v1.7.6 (2014-10-02)
 * Added some additional LocalSystem tests (provided by sunglim) to OIPF Configuration test group
 
