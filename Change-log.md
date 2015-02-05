@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.8.0 (2015-02-05)
+* Changed stream to fix AV components test. Finally a new video here :-)
+
 # v1.7.7 (2014-12-09, IRT workshop version)
 * Fixed cache parameter in memory audio test
 * Mark failed tests that are not mandatory more clearly
