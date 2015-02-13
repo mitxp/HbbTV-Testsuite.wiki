@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.8.1 (2015-02-13)
+* Moved all media files to the repository. Nearly all videos and all audios are now served directly from testsuite server. This changed all video URLs, but we now can versionize the media files, too. Additionally, all streaming PHP files are now also available in the repository. There is one exception: All DOLBY files are only available from DOLBY servers (due to copyright issues).
+* Video formats: Added test for relative video file URL
+
 # v1.8.0 (2015-02-05)
 * Changed stream to fix AV components test. Finally a new video here :-)
 
