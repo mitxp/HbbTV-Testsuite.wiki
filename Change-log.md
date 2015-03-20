@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v1.8.2 (2015-03-20)
+* Added TDT/TOT to transport stream
+* Video formats: Added MPEG DASH video
+
 # v1.8.1 (2015-02-13)
 * Moved all media files to the repository. Nearly all videos and all audios are now served directly from testsuite server. This changed all video URLs, but we now can versionize the media files, too. Additionally, all streaming PHP files are now also available in the repository. There is one exception: All DOLBY files are only available from DOLBY servers (due to copyright issues).
 * Video formats: Added test for relative video file URL
