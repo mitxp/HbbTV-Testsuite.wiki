@@ -1,6 +1,15 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.0.1 (2015-07-14)
+* Video formats: Fixed MPEG DASH video MPD to be HbbTV compliant
+
+# v2.0.0 (2015-06-18)
+* Added HTML5 video tests for HbbTV 1.3
+* Added CSS3 tests for HbbTV 1.3
+* Added localStorage tests for HbbTV 1.3
+* Bugfix for Dolby tests on HbbTV 1.2 devices in getCurrentActiveComponents test after deactivating all components
+
 # v1.8.2 (2015-03-20)
 * Added TDT/TOT to transport stream
 * Video formats: Added MPEG DASH video
