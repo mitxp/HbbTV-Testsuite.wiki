@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.0.2 (2015-07-27)
+* User agent: Allowed HbbTV version 1.3.1 in user agent test
+
 # v2.0.1 (2015-07-14)
 * Video formats: Fixed MPEG DASH video MPD to be HbbTV compliant
 
