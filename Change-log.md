@@ -4,6 +4,7 @@ This page lists all changes on the test suite.
 # v2.0.3 (2015-09-28)
 * Base.js: Removed line setting the keyset value via attribute assignment (not HbbTV compatible).
 * Dolby "Multi-language in MPEG DASH": Fixed language check to match MPD (FRA+ENG instead of ENG+DEU).
+* Added preliminary MPEG DASH live stream test. Looking forward to feedback on this stream.
 
 # v2.0.2 (2015-07-27)
 * User agent: Allowed HbbTV version 1.3.1 in user agent test
