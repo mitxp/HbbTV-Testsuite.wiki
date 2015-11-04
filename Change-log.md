@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.1.0 (2015-11-04)
+* Cookies / localStorage: Added test for localStorage in DSM-CC based applications
+* Application manager: Added test for protocol order in AIT signalling
+* Added HTML5 player events test
+* removed translate3d from CSS3 tests
+
 # v2.0.3 (2015-09-28)
 * Base.js: Removed line setting the keyset value via attribute assignment (not HbbTV compatible).
 * Dolby "Multi-language in MPEG DASH": Fixed language check to match MPD (FRA+ENG instead of ENG+DEU).
