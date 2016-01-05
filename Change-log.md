@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.1.1 (2016-01-05)
+* DOLBY video format: additional testing while selecting components
+* HTML5 video: free resources when closing video, wait at end of video to get all events
+
 # v2.1.0 (2015-11-04)
 * Cookies / localStorage: Added test for localStorage in DSM-CC based applications
 * Application manager: Added test for protocol order in AIT signalling
