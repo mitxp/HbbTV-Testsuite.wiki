@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.1.2 (2016-01-08)
+* Moved animgif test to the "Animation" tests to shorten the lists of tests in the main menu
+
 # v2.1.1 (2016-01-05)
 * DOLBY video format: additional testing while selecting components
 * HTML5 video: free resources when closing video, wait at end of video to get all events
