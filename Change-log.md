@@ -1,6 +1,17 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.2.0 (2016-04-12)
+* Video formats: Stream media content only in case of HTTP GET
+* Video formats: fixed player/mime type for live TS stream
+* Video events: Don't display anything about waiting for onPlayPositionChanged events, as they are not required
+* Application manager: New broadcast-independent security test
+* Application manager: Don't claim success when app is starting
+* EIT: require at least 3 scheduled events to pass test
+* OIPF Configuration: added test for UI language
+* HTML5 video: Fixed player event check
+* Updated stream files for DVB-S/DVB-T
+
 # v2.1.2 (2016-01-08)
 * Moved animgif test to the "Animation" tests to shorten the lists of tests in the main menu
 
