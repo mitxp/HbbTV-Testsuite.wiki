@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.2.1 (2016-05-04)
+* Added CNs to ClientSSL test
+* Fixed meta http-equiv header (see issue #36)
+* Generated new stream to reflect fixed meta http-equiv headers in carousels
+
 # v2.2.0 (2016-04-12)
 * Video formats: Stream media content only in case of HTTP GET
 * Video formats: fixed player/mime type for live TS stream
