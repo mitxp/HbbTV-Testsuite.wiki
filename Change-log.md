@@ -2,7 +2,8 @@
 This page lists all changes on the test suite.
 
 # v2.2.1 (2016-05-04)
-* Added CNs to ClientSSL test
+* Application manager: Added broadcast-independent security test to repository
+* ClientSSL: Added new CNs to test
 * Fixed meta http-equiv header (see issue #36)
 * Generated new stream to reflect fixed meta http-equiv headers in carousels
 
