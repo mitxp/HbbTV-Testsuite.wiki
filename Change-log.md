@@ -1,6 +1,13 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v2.2.2 (2016-07-20)
+* User agent test: added support for hbbtv 1.4 user agent
+* Get and set channel: use Channel.ID_DVB_ constants from instance rather than class
+* Application manager: release video before hiding
+* General: fixed content type for user agents on devices which claim to be chrome
+* General: new TS stream released
+
 # v2.2.1 (2016-05-04)
 * Application manager: Added broadcast-independent security test to repository
 * ClientSSL: Added new CNs to test
