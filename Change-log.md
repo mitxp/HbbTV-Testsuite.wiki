@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.0.0 (2016-11-24, IRT workshop version)
+* Automation support (press blue color key on start page)
+* Changed all tests for automation, minor changes and bugfixes on the way
+* New Transport Stream released
+
 # v2.2.2 (2016-07-20)
 * User agent test: added support for hbbtv 1.4 user agent
 * Get and set channel: use Channel.ID_DVB_ constants from instance rather than class
