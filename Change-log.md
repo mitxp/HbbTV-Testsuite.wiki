@@ -1,6 +1,13 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.0.1 (2017-01-02)
+* Fixed illegal php code in appmanager/preferdsmcc.html (thanks to dblachmut!)
+* Fixed automation status reporting
+* Corrected content-type for streamevent XML
+* Correctly display test result in cookies tests
+* Happy new year!
+
 # v3.0.0 (2016-11-24, IRT workshop version)
 * Automation support (press blue color key on start page)
 * Changed all tests for automation, minor changes and bugfixes on the way
