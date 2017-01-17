@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.0 (2017-01-17)
+* More extensive testing on StreamEvents
+* New Transport Stream released
+
 # v3.0.1 (2017-01-02)
 * Fixed illegal php code in appmanager/preferdsmcc.html (thanks to dblachmut!)
 * Fixed automation status reporting
