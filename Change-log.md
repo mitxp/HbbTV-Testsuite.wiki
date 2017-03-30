@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.1 (2017-03-29, IRT workshop version)
+* Minor debugging change for on StreamEvents test
+* New Transport Stream released
+* New stream contains HTTPS test (own service) and updated Large-DSMCC test (also separate service)
+
 # v3.1.0 (2017-01-17)
 * More extensive testing on StreamEvents
 * New Transport Stream released
