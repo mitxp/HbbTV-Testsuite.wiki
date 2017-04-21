@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.2 (2017-04-21)
+* Detect undefined (unconfigured) parental rating settings
+
 # v3.1.1 (2017-03-29, IRT workshop version)
 * Minor debugging change for on StreamEvents test
 * New Transport Stream released
