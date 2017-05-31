@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.3 (2017-05-31)
+* OIPF Parental control: allow name and value to be defined in class, so do not use ownProperty
+* OIPF Config: allow localSysDeviceID to be an empty string
+* App manager: do not report (incomplete) result while starting app
+
 # v3.1.2 (2017-04-21)
 * Detect undefined (unconfigured) parental rating settings
 
