@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.4 (2017-06-13)
+* HTML5 video: stop() but no release() on video/broadcast before playing HTML5 to free resources for broadband according to HbbTV 1.4.1 spec
+
 # v3.1.3 (2017-05-31)
 * OIPF Parental control: allow name and value to be defined in class, so do not use ownProperty
 * OIPF Config: allow localSysDeviceID to be an empty string
