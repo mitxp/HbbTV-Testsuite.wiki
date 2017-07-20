@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.5 (2017-07-19, IRT workshop version)
+* OIPF Config: allow undefined and empty string for serialNumber and deviceId
+* Dolby tests: improved error messages, removed double-false status reporting
+* Player events: parse status from onPlayStateChange parameter if available
+* Automation reporting: Allow reporting from other domains
+
 # v3.1.4 (2017-06-13)
 * HTML5 video: stop() but no release() on video/broadcast before playing HTML5 to free resources for broadband according to HbbTV 1.4.1 spec
 
