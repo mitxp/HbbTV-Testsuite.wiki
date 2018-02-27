@@ -1,6 +1,13 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.6 (2018-02-27, IRT workshop version)
+* StreamEvent: Added 2nd event ID to test correct listener register process
+* OIPF Parental control: Fixed display of age
+* App manager - XML AIT: Added check for video access
+* General: unified spec version reference in test name
+* New Transport Stream released
+
 # v3.1.5 (2017-07-19, IRT workshop version)
 * OIPF Config: allow undefined and empty string for serialNumber and deviceId
 * Dolby tests: improved error messages, removed double-false status reporting
