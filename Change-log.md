@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.7 (2018-03-23)
+* Channels: Added test to query network_id
+* New Transport Stream released to fix carousel for storage groups test
+
 # v3.1.6 (2018-02-27, IRT workshop version)
 * StreamEvent: Added 2nd event ID to test correct listener register process
 * OIPF Parental control: Fixed display of age
