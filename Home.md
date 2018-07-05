@@ -1,4 +1,5 @@
 # Welcome to the HbbTV-Testsuite wiki!
+This Testsuite is maintained by [MIT-xperts GmbH](https://www.mit-xperts.com/). Visit us for HbbTV playout systems and HbbTV applications.
 
 ## Running the test suite
 You can run the test suite on [[http://itv.mit-xperts.com/hbbtvtest/index.php]]
