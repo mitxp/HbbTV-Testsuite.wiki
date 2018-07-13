@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.8 (2018-07-13)
+* OIPF Configuration: added tests for new HbbTV 1.4.1 features (thanks go to @lixx19)
+* Font rendering: added description for more clarity
+* Player events: changed URL of invalid stream, as it became valid unexpectedly
+* (behind the scenes: removed removed php warnings)
+
 # v3.1.7 (2018-03-23)
 * Channels: Added test to query network_id
 * New Transport Stream released to fix carousel for storage groups test
