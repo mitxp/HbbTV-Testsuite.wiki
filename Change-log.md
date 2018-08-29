@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+# v3.1.9 (2018-08-29)
+* OIPF Capabilities: changed validation of XML so that huge XML data does not cause the test to fail
+* EIT: narrowed query time range for scheduled events
+* Video formats: Fixed "Accept-Ranges" header for the MPEG TS Livestream
+
 # v3.1.8 (2018-07-13)
 * OIPF Configuration: added tests for new HbbTV 1.4.1 features (thanks go to @lixx19)
 * Font rendering: added description for more clarity
