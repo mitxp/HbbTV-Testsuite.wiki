@@ -6,7 +6,7 @@ This page lists all changes on the test suite.
 * Parental control: changed check to validate the value, which errata now specifies to be the age (before there was an ambiguity)
 * User Agent: Allow 1.5.1 HbbTV version in User Agent
 * Video formats: New URLs
-* New Transport Stream released
+* New Transport Stream released, now contains new services for testing: ARDTest-LStorage1, ARDTest-CookieW, ARDTest-CookieD, ARDTest-DsmStart
 
 ## v3.1.9 (2018-08-29)
 * OIPF Capabilities: changed validation of XML so that huge XML data does not cause the test to fail
