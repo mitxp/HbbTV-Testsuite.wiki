@@ -4,7 +4,7 @@ This Testsuite is maintained by [MIT-xperts GmbH](https://www.mit-xperts.com/). 
 ## Running the test suite
 You can run the test suite on [[http://itv.mit-xperts.com/hbbtvtest/index.php]]
 To run the test suite, you need to run it in a pre-defined environment. A test stream for the testsuite can be downloaded from 
-[[http://download.mit-xperts.com/hbbtvts201803.zip]]
+[[http://download.mit-xperts.com/hbbtvts201906.zip]]
 
 ## Installation
 For installation issues, and for a small howto for creating new tests, please read the [[https://github.com/mitxp/HbbTV-Testsuite/blob/master/README.txt]]
