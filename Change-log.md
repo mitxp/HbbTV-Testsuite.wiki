@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.2.1 (2019-10-30)
+* HTML5 video: wait for play-state-change when binding broadcast video to current channel
+* OIPF Configuration: adapted language string verification to new HbbTV 1.5.1 wildcards
+
 ## v3.2.0 (2019-07-01)
 * HTML5 video: Added bindToCurrentChannel() before calling stop(), otherwise the stop call did not have any effect
 * Parental control: changed check to validate the value, which errata now specifies to be the age (before there was an ambiguity)
