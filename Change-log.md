@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.2.2 (2020-02-05)
+* Released new TS streams fixing issues in the HbbTV-StartDsm test (carousel could not be downloaded)
+
 ## v3.2.1 (2019-10-30)
 * HTML5 video: wait for play-state-change when binding broadcast video to current channel
 * OIPF Configuration: adapted language string verification to new HbbTV 1.5.1 wildcards
