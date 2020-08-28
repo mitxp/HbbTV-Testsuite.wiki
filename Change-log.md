@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.3.0 (2020-08-28)
+* CORS XHR test added
+* removed PlayReady DRM test as Dolby's DRM server stopped working
+* HTML5 Video: event race condition fix
+* Client SSL: load image test added 
+
 ## v3.2.2 (2020-02-05)
 * Released new TS streams fixing issues in the HbbTV-StartDsm test (carousel could not be downloaded)
 
