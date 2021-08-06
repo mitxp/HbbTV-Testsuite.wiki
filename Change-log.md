@@ -1,6 +1,13 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.4.0 (2021-07-30)
+* Released new TS streams fixing issues in the XML-AIT Tests
+* More CORS header in SSL certcheck
+* Mention HbbTV 1.4.1 with localStorage test
+* Allow HbbTV 1.5.1 User Agent
+* Host the media files on itv.mit-xperts.com to be more independent from others (Note: DOLBY tests are still hosted by dolby.com)
+
 ## v3.3.0 (2020-08-28)
 * CORS XHR test added
 * removed PlayReady DRM test as Dolby's DRM server stopped working
