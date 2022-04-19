@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.4.1 (2022-04-19)
+* Updated DASH Livestream (Geolocation) URL
+* Updated DOLBY test stream URL
+* Updated list of CNs for Client-SSL check
+
 ## v3.4.0 (2021-07-30)
 * Released new TS streams fixing issues in the XML-AIT Tests
 * More CORS header in SSL certcheck
