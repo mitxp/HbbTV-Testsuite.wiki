@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.4.2 (2022-05-27)
+* HTML5 video test: Hide broadcast video object while HTML5 video is playing
+
 ## v3.4.1 (2022-04-19)
 * Updated DASH Livestream (Geolocation) URL
 * Updated DOLBY test stream URL
