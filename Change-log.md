@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.4.3 (2022-07-05)
+* No actual test change, but support for running the Testsuite on a php8 server
+
 ## v3.4.2 (2022-05-27)
 * HTML5 video test: Hide broadcast video object while HTML5 video is playing
 
