@@ -1,6 +1,12 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.5.0 (2024-12-19)
+* Added HbbTV 1.7.1 Accessability tests
+* Improved capabilities display
+* Improved ClientSSL certificate check
+* Switched to new DASH Livestream URL
+
 ## v3.4.3 (2022-07-05)
 * No actual test change, but support for running the Testsuite on a php8 server
 
