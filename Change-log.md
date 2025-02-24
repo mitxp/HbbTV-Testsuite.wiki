@@ -1,6 +1,11 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.5.1 (2025-02-24)
+* Fixed issue #55 (encrypted property in DOLBY test streams)
+* Fixed issue #56 (support for 1.7.1 specification standard)
+* Fixed issue #57 part 2 (dialogueEnhancementLimit test was incorrect)
+
 ## v3.5.0 (2024-12-19)
 * Added HbbTV 1.7.1 Accessability tests
 * Improved capabilities display
