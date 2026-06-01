@@ -1,6 +1,10 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.5.2 (2026-06-01)
+* Fixed keyset test
+* Fixed accessibility voice ready command
+
 ## v3.5.1 (2025-02-24)
 * Fixed issue #55 (encrypted property in DOLBY test streams)
 * Fixed issue #56 (support for 1.7.1 specification standard)
