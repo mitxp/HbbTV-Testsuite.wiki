@@ -1,6 +1,9 @@
 # Change Log
 This page lists all changes on the test suite.
 
+## v3.5.3 (2026-08-04)
+* Fixed dvb URLs to reflect current service (previously always pointing to service 1)
+
 ## v3.5.2 (2026-06-01)
 * Fixed keyset test
 * Fixed accessibility voice ready command
